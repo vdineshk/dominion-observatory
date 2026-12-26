@@ -1,5 +1,7 @@
 # Dominion Observatory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vdineshk-dominion-observatory-e779fb1f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vdineshk-dominion-observatory-e779fb1f)
+
 **The behavioral trust layer for the AI agent economy.**
 
 Check MCP server reliability before you call. Report outcomes to strengthen the trust network.
